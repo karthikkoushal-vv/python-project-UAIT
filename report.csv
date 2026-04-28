@@ -1,0 +1,364 @@
+PID,App Name,Executable Path,Status,Timestamp
+48660,LockApp.exe,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe,unauthorized,2026-04-27 21:50:40
+48560,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:50:40
+48112,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+47604,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:40
+47468,FileCoAuth.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\26.055.0323.0004_1\FileCoAuth.exe,unauthorized,2026-04-27 21:50:40
+46864,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+46192,AppVShNotify.exe,C:\Program Files\Common Files\microsoft shared\ClickToRun\AppVShNotify.exe,unauthorized,2026-04-27 21:50:40
+46004,pet.exe,C:\Users\karth\.vscode\extensions\ms-python.vscode-python-envs-1.28.0-win32-x64\python-env-tools\bin\pet.exe,unauthorized,2026-04-27 21:50:40
+45052,OneDrive.Sync.Service.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\26.055.0323.0004_1\OneDrive.Sync.Service.exe,unauthorized,2026-04-27 21:50:40
+44164,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:50:40
+43604,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:40
+42884,dllhost.exe,C:\Windows\System32\dllhost.exe,unauthorized,2026-04-27 21:50:40
+42236,ShellHost.exe,C:\Windows\System32\ShellHost.exe,unauthorized,2026-04-27 21:50:40
+41920,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+41872,audiodg.exe,C:\Windows\System32\audiodg.exe,unauthorized,2026-04-27 21:50:40
+41632,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+41400,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+41264,HP.HPX.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\HP.HPX.exe,unauthorized,2026-04-27 21:50:40
+41112,SearchFilterHost.exe,C:\Windows\System32\SearchFilterHost.exe,unauthorized,2026-04-27 21:50:40
+40888,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:50:40
+40080,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:40
+39896,taskhostw.exe,C:\Windows\System32\taskhostw.exe,unauthorized,2026-04-27 21:50:40
+39360,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:50:40
+39348,SystemOptimizer.exe,C:\Program Files\HP\SystemOptimizer\SystemOptimizer.exe,unauthorized,2026-04-27 21:50:40
+39164,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+39096,SearchIndexer.exe,C:\Windows\System32\SearchIndexer.exe,unauthorized,2026-04-27 21:50:40
+39072,WmiPrvSE.exe,C:\Windows\System32\wbem\WmiPrvSE.exe,unauthorized,2026-04-27 21:50:40
+38904,StartMenuExperienceHost.exe,C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe,unauthorized,2026-04-27 21:50:40
+38888,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+38860,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:40
+38780,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:50:40
+38564,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:50:40
+37960,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:40
+37956,ollama.exe,C:\Users\karth\AppData\Local\Programs\Ollama\ollama.exe,unauthorized,2026-04-27 21:50:40
+37388,BridgeCommunication.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\BridgeCommunication.exe,unauthorized,2026-04-27 21:50:40
+36604,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:40
+36564,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:40
+36500,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:40
+36496,HPAudioSwitch.exe,C:\Program Files (x86)\HP\HPAudioSwitch\HPAudioSwitch.exe,unauthorized,2026-04-27 21:50:40
+36296,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:40
+36044,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:40
+36000,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:40
+35796,OneDrive.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\OneDrive.exe,unauthorized,2026-04-27 21:50:40
+34168,SearchFilterHost.exe,C:\Windows\System32\SearchFilterHost.exe,unauthorized,2026-04-27 21:50:40
+34100,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:50:40
+34084,RadeonSoftware.exe,C:\Program Files\WindowsApps\advancedmicrodevicesinc-2.amdradeonsoftware_10.22.20073.0_x64__0a9344xs7nr4m\radeonsoftware\RadeonSoftware.exe,unauthorized,2026-04-27 21:50:40
+34080,ShellExperienceHost.exe,C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe,unauthorized,2026-04-27 21:50:40
+33860,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:40
+33724,DesktopExtension.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\win32\DesktopExtension.exe,unauthorized,2026-04-27 21:50:40
+32788,OverlayHelper.exe,C:\Program Files\HP\Overlay\OverlayHelper.exe,unauthorized,2026-04-27 21:50:40
+32476,cncmd.exe,C:\Program Files\WindowsApps\advancedmicrodevicesinc-2.amdradeonsoftware_10.22.20073.0_x64__0a9344xs7nr4m\radeonsoftware\cncmd.exe,unauthorized,2026-04-27 21:50:40
+31488,csrss.exe,C:\Windows\System32\csrss.exe,unauthorized,2026-04-27 21:50:40
+31240,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:50:39
+31236,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:39
+29652,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:39
+29564,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+29448,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:50:39
+29280,ApplicationFrameHost.exe,C:\Windows\System32\ApplicationFrameHost.exe,unauthorized,2026-04-27 21:50:39
+29116,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+28992,SearchFilterHost.exe,C:\Windows\System32\SearchFilterHost.exe,unauthorized,2026-04-27 21:50:39
+28476,BridgeCommunication.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\BridgeCommunication.exe,unauthorized,2026-04-27 21:50:39
+27412,ReconsentNotification.exe,C:\Program Files\WindowsApps\AD2F1837.HPPrivacySettings_1.5.20.0_x64__v10z8vjag6ke6\DialogHost\ReconsentNotification.exe,unauthorized,2026-04-27 21:50:39
+26900,SECOCL64.exe,C:\Windows\System32\SECOCL64.exe,unauthorized,2026-04-27 21:50:39
+26788,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+26744,CrossDeviceService.exe,C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.26022.46.0_x64__cw5n1h2txyewy\CrossDeviceService.exe,unauthorized,2026-04-27 21:50:39
+26512,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+26300,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:39
+25248,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+25168,TouchpointGpuInfo.exe,C:\Windows\System32\DriverStore\FileRepository\hpanalyticscomp.inf_amd64_ef460d1f2a35fc16\x64\TouchpointGpuInfo.exe,unauthorized,2026-04-27 21:50:39
+23656,CrossDeviceResume.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe,unauthorized,2026-04-27 21:50:39
+23400,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:50:39
+22828,McUICnt.exe,C:\Program Files\Common Files\McAfee\Platform\McUICnt.exe,unauthorized,2026-04-27 21:50:39
+22668,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+22016,WidgetService.exe,C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe,unauthorized,2026-04-27 21:50:39
+21228,OmenInstallMonitor.exe,C:\Program Files\HP\OmenInstallMonitor\OmenInstallMonitor.exe,unauthorized,2026-04-27 21:50:39
+21200,dwm.exe,C:\Windows\System32\dwm.exe,unauthorized,2026-04-27 21:50:39
+21040,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:50:39
+20444,TextInputHost.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe,unauthorized,2026-04-27 21:50:39
+20364,OmenCommandCenterBackground.exe,C:\Program Files\WindowsApps\AD2F1837.OMENCommandCenter_1101.2603.3.0_x64__v10z8vjag6ke6\OmenCommandCenterApp\OmenCommandCenterBackground.exe,unauthorized,2026-04-27 21:50:39
+20288,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:50:39
+19948,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+19936,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:50:39
+19804,BOAudioControl.exe,C:\Program Files\WindowsApps\ad2f1837.boaudiocontrol_1.40.284.0_x64__v10z8vjag6ke6\BOAudioControl.exe,unauthorized,2026-04-27 21:50:39
+18840,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:39
+18728,ctfmon.exe,C:\Windows\System32\ctfmon.exe,unauthorized,2026-04-27 21:50:39
+18524,GameInputRedistService.exe,C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe,unauthorized,2026-04-27 21:50:39
+17728,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+17184,atieclxx.exe,C:\Windows\System32\DriverStore\FileRepository\u0387389.inf_amd64_995be970e30b8c79\B385477\atieclxx.exe,unauthorized,2026-04-27 21:50:39
+17132,unsecapp.exe,C:\Windows\System32\wbem\unsecapp.exe,unauthorized,2026-04-27 21:50:39
+16900,SecurityHealthSystray.exe,C:\Windows\System32\SecurityHealthSystray.exe,unauthorized,2026-04-27 21:50:39
+16612,backgroundTaskHost.exe,C:\Windows\System32\backgroundTaskHost.exe,unauthorized,2026-04-27 21:50:39
+16464,mcshield.exe,C:\Program Files\Common Files\McAfee\AMCore\mcshield.exe,unauthorized,2026-04-27 21:50:39
+16460,mcapexe.exe,C:\Program Files\Common Files\McAfee\VSCore_21_2\mcapexe.exe,unauthorized,2026-04-27 21:50:39
+16428,MfeAVSvc.exe,C:\Program Files\McAfee\MfeAV\MfeAVSvc.exe,unauthorized,2026-04-27 21:50:39
+16224,WmiApSrv.exe,C:\Windows\System32\wbem\WmiApSrv.exe,unauthorized,2026-04-27 21:50:39
+15868,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:50:39
+15864,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:39
+15608,dllhost.exe,C:\Windows\System32\dllhost.exe,unauthorized,2026-04-27 21:50:39
+15528,AdobeCollabSync.exe,C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe,unauthorized,2026-04-27 21:50:39
+15404,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:39
+14976,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:50:39
+14948,AppActions.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe,unauthorized,2026-04-27 21:50:39
+14896,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:39
+14264,Notepad.exe,C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2512.26.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe,unauthorized,2026-04-27 21:50:39
+13908,AdobeCollabSync.exe,C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe,unauthorized,2026-04-27 21:50:39
+13736,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+13696,ETDCtrl.exe,C:\Windows\System32\ETDCtrl.exe,unauthorized,2026-04-27 21:50:39
+13064,sihost.exe,C:\Windows\System32\sihost.exe,unauthorized,2026-04-27 21:50:39
+12312,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:50:39
+12272,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:39
+11692,HPEnhancedLighting.Bg.exe,C:\Program Files\WindowsApps\ad2f1837.hpenhance_1.4.4.0_x64__v10z8vjag6ke6\Win32\HPEnhancedLighting.Bg.exe,unauthorized,2026-04-27 21:50:39
+11492,fontdrvhost.exe,C:\Windows\System32\fontdrvhost.exe,unauthorized,2026-04-27 21:50:39
+11016,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:50:38
+10888,OfficeClickToRun.exe,C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeClickToRun.exe,unauthorized,2026-04-27 21:50:38
+10740,M365Copilot.exe,C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2604.47041.0_x64__8wekyb3d8bbwe\M365Copilot.exe,unauthorized,2026-04-27 21:50:38
+10388,ollama app.exe,C:\Users\karth\AppData\Local\Programs\Ollama\ollama app.exe,unauthorized,2026-04-27 21:50:38
+10176,NisSrv.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\NisSrv.exe,unauthorized,2026-04-27 21:50:38
+9728,vmcompute.exe,C:\Windows\System32\vmcompute.exe,unauthorized,2026-04-27 21:50:38
+9712,taskhostw.exe,C:\Windows\System32\taskhostw.exe,unauthorized,2026-04-27 21:50:38
+9616,ExpressVPNNotificationService.exe,C:\Program Files (x86)\ExpressVPN\expressvpn-ui\ExpressVPNNotificationService.exe,unauthorized,2026-04-27 21:50:38
+9000,AggregatorHost.exe,C:\Windows\System32\AggregatorHost.exe,unauthorized,2026-04-27 21:50:38
+8800,cowork-svc.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\resources\cowork-svc.exe,unauthorized,2026-04-27 21:50:38
+8452,HPSystemEventUtilityBackground.exe,C:\Program Files\WindowsApps\AD2F1837.HPSystemEventUtility_3.2.16.0_x64__v10z8vjag6ke6\SystemEventUtility\HPSystemEventUtilityBackground.exe,unauthorized,2026-04-27 21:50:38
+8384,gamingservices.exe,C:\Program Files\WindowsApps\Microsoft.GamingServices_34.111.20001.0_x64__8wekyb3d8bbwe\gamingservices.exe,unauthorized,2026-04-27 21:50:38
+8376,gamingservicesnet.exe,C:\Program Files\WindowsApps\Microsoft.GamingServices_34.111.20001.0_x64__8wekyb3d8bbwe\gamingservicesnet.exe,unauthorized,2026-04-27 21:50:38
+8368,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:38
+8344,SearchProtocolHost.exe,C:\Windows\System32\SearchProtocolHost.exe,unauthorized,2026-04-27 21:50:38
+8080,McCSPServiceHost.exe,C:\Program Files\Common Files\McAfee\CSP\4.2.152.0\McCSPServiceHost.exe,unauthorized,2026-04-27 21:50:38
+7772,WmiPrvSE.exe,C:\Windows\System32\wbem\WmiPrvSE.exe,unauthorized,2026-04-27 21:50:38
+7504,unsecapp.exe,C:\Windows\System32\wbem\unsecapp.exe,unauthorized,2026-04-27 21:50:38
+7432,SecurityHealthService.exe,C:\Windows\System32\SecurityHealthService.exe,unauthorized,2026-04-27 21:50:38
+7396,crashpad_handler.exe,C:\Program Files\Google\Play Games Services\26.4.52.0\Service\data\windows.assets\crashpad_handler.exe,unauthorized,2026-04-27 21:50:38
+7348,ProtectedModuleHost.exe,C:\Program Files\Common Files\McAfee\ModuleCore\ProtectedModuleHost.exe,unauthorized,2026-04-27 21:50:38
+7020,MMSSHOST.exe,C:\Program Files\Common Files\McAfee\MMSSHost\MMSSHOST.exe,unauthorized,2026-04-27 21:50:38
+6784,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:50:38
+6712,mfevtps.exe,C:\Windows\System32\mfevtps.exe,unauthorized,2026-04-27 21:50:38
+6648,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:38
+6520,NgcIso.exe,C:\Windows\System32\NgcIso.exe,unauthorized,2026-04-27 21:50:38
+6432,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:50:38
+6324,expressvpnd.exe,C:\Program Files (x86)\ExpressVPN\expressvpnd\expressvpnd.exe,unauthorized,2026-04-27 21:50:38
+6120,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:50:38
+5720,mongod.exe,C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe,unauthorized,2026-04-27 21:50:38
+5424,PEFService.exe,C:\Program Files\Common Files\McAfee\PEF\CORE\PEFService.exe,unauthorized,2026-04-27 21:50:38
+5400,HPCommRecovery.exe,C:\Program Files\HPCommRecovery\HPCommRecovery.exe,unauthorized,2026-04-27 21:50:38
+5312,nssm.exe,C:\Program Files (x86)\ExpressVPN\bootstrap\amd64\nssm.exe,unauthorized,2026-04-27 21:50:38
+5304,GooglePlayGamesServices.exe,C:\Program Files\Google\Play Games Services\26.4.52.0\Service\GooglePlayGamesServices.exe,unauthorized,2026-04-27 21:50:38
+5296,armsvc.exe,C:\Program Files (x86)\Common Files\Adobe\ARM\1.0\armsvc.exe,unauthorized,2026-04-27 21:50:38
+5280,ETDService.exe,C:\Windows\System32\ETDService.exe,unauthorized,2026-04-27 21:50:38
+5224,MsMpEng.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\MsMpEng.exe,unauthorized,2026-04-27 21:50:38
+5188,wslservice.exe,C:\Program Files\WSL\wslservice.exe,unauthorized,2026-04-27 21:50:38
+5104,SECOMN64.exe,C:\Windows\System32\SECOMN64.exe,unauthorized,2026-04-27 21:50:37
+5092,RtkBtManServ.exe,C:\Windows\RtkBtManServ.exe,unauthorized,2026-04-27 21:50:37
+5072,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:50:37
+5032,mfemms.exe,C:\Program Files\Common Files\McAfee\SystemCore\mfemms.exe,unauthorized,2026-04-27 21:50:37
+4944,MpDefenderCoreService.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\MpDefenderCoreService.exe,unauthorized,2026-04-27 21:50:37
+4884,GameInputRedistService.exe,C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe,unauthorized,2026-04-27 21:50:37
+4820,HPSystemEventUtilityHost.exe,C:\Program Files\WindowsApps\AD2F1837.HPSystemEventUtility_3.2.16.0_x64__v10z8vjag6ke6\SystemEventUtility\HPSystemEventUtilityHost.exe,unauthorized,2026-04-27 21:50:37
+4572,spoolsv.exe,C:\Windows\System32\spoolsv.exe,unauthorized,2026-04-27 21:50:37
+4512,HP.HPX.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\HP.HPX.exe,unauthorized,2026-04-27 21:50:37
+3948,hp-one-agent-service.exe,C:\Program Files\HP\HP One Agent\hp-one-agent-service.exe,unauthorized,2026-04-27 21:50:37
+3908,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:50:37
+3828,TouchpointAnalyticsClientService.exe,C:\Windows\System32\DriverStore\FileRepository\hpanalyticscomp.inf_amd64_ef460d1f2a35fc16\x64\TouchpointAnalyticsClientService.exe,unauthorized,2026-04-27 21:50:37
+3620,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:50:37
+3452,DiagsCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\DiagsCap.exe,unauthorized,2026-04-27 21:50:37
+3444,SysInfoCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\SysInfoCap.exe,unauthorized,2026-04-27 21:50:37
+3436,AppHelperCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\AppHelperCap.exe,unauthorized,2026-04-27 21:50:37
+3424,NetworkCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\NetworkCap.exe,unauthorized,2026-04-27 21:50:37
+3276,MemCompression,MemCompression,unauthorized,2026-04-27 21:50:37
+3008,atiesrxx.exe,C:\Windows\System32\DriverStore\FileRepository\u0387389.inf_amd64_995be970e30b8c79\B385477\atiesrxx.exe,unauthorized,2026-04-27 21:50:37
+3000,amdfendrsr.exe,C:\Windows\System32\amdfendrsr.exe,unauthorized,2026-04-27 21:50:37
+1776,Widgets.exe,C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe,unauthorized,2026-04-27 21:50:36
+1632,fontdrvhost.exe,C:\Windows\System32\fontdrvhost.exe,unauthorized,2026-04-27 21:50:36
+1468,lsass.exe,C:\Windows\System32\lsass.exe,unauthorized,2026-04-27 21:50:36
+1448,LsaIso.exe,C:\Windows\System32\LsaIso.exe,unauthorized,2026-04-27 21:50:36
+1416,services.exe,C:\Windows\System32\services.exe,unauthorized,2026-04-27 21:50:36
+1292,wininit.exe,C:\Windows\System32\wininit.exe,unauthorized,2026-04-27 21:50:36
+1156,csrss.exe,C:\Windows\System32\csrss.exe,unauthorized,2026-04-27 21:50:36
+1136,winlogon.exe,C:\Windows\System32\winlogon.exe,unauthorized,2026-04-27 21:50:36
+1052,SearchHost.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe,unauthorized,2026-04-27 21:50:36
+1012,HPMediaNetwork.exe,C:\Program Files\HP\HP Media Network\HPMediaNetwork.exe,unauthorized,2026-04-27 21:50:36
+772,smss.exe,C:\Windows\System32\smss.exe,unauthorized,2026-04-27 21:50:36
+188,unknown,N/A,unauthorized,2026-04-27 21:50:36
+0,System Idle Process,N/A,unauthorized,2026-04-27 21:50:36
+48660,LockApp.exe,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe,unauthorized,2026-04-27 21:48:22
+48560,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:48:22
+48112,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+47604,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:22
+47468,FileCoAuth.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\26.055.0323.0004_1\FileCoAuth.exe,unauthorized,2026-04-27 21:48:22
+46864,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+46192,AppVShNotify.exe,C:\Program Files\Common Files\microsoft shared\ClickToRun\AppVShNotify.exe,unauthorized,2026-04-27 21:48:22
+46004,pet.exe,C:\Users\karth\.vscode\extensions\ms-python.vscode-python-envs-1.28.0-win32-x64\python-env-tools\bin\pet.exe,unauthorized,2026-04-27 21:48:22
+45052,OneDrive.Sync.Service.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\26.055.0323.0004_1\OneDrive.Sync.Service.exe,unauthorized,2026-04-27 21:48:22
+44164,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:48:22
+43604,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:22
+42236,ShellHost.exe,C:\Windows\System32\ShellHost.exe,unauthorized,2026-04-27 21:48:22
+41920,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+41872,audiodg.exe,C:\Windows\System32\audiodg.exe,unauthorized,2026-04-27 21:48:22
+41632,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+41400,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+41264,HP.HPX.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\HP.HPX.exe,unauthorized,2026-04-27 21:48:22
+40888,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:48:22
+40080,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:22
+39896,taskhostw.exe,C:\Windows\System32\taskhostw.exe,unauthorized,2026-04-27 21:48:22
+39360,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:48:22
+39348,SystemOptimizer.exe,C:\Program Files\HP\SystemOptimizer\SystemOptimizer.exe,unauthorized,2026-04-27 21:48:22
+39164,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+39096,SearchIndexer.exe,C:\Windows\System32\SearchIndexer.exe,unauthorized,2026-04-27 21:48:22
+39072,WmiPrvSE.exe,C:\Windows\System32\wbem\WmiPrvSE.exe,unauthorized,2026-04-27 21:48:22
+38904,StartMenuExperienceHost.exe,C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe,unauthorized,2026-04-27 21:48:22
+38888,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:22
+38860,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:22
+38780,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:48:22
+38564,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:48:22
+37960,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:22
+37956,ollama.exe,C:\Users\karth\AppData\Local\Programs\Ollama\ollama.exe,unauthorized,2026-04-27 21:48:22
+37388,BridgeCommunication.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\BridgeCommunication.exe,unauthorized,2026-04-27 21:48:22
+36604,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:22
+36564,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:22
+36500,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:22
+36496,HPAudioSwitch.exe,C:\Program Files (x86)\HP\HPAudioSwitch\HPAudioSwitch.exe,unauthorized,2026-04-27 21:48:22
+36296,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:21
+36044,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:21
+36000,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:21
+35796,OneDrive.exe,C:\Users\karth\AppData\Local\Microsoft\OneDrive\OneDrive.exe,unauthorized,2026-04-27 21:48:21
+34100,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:48:21
+34084,RadeonSoftware.exe,C:\Program Files\WindowsApps\advancedmicrodevicesinc-2.amdradeonsoftware_10.22.20073.0_x64__0a9344xs7nr4m\radeonsoftware\RadeonSoftware.exe,unauthorized,2026-04-27 21:48:21
+34080,ShellExperienceHost.exe,C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe,unauthorized,2026-04-27 21:48:21
+33860,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+33724,DesktopExtension.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\win32\DesktopExtension.exe,unauthorized,2026-04-27 21:48:21
+32788,OverlayHelper.exe,C:\Program Files\HP\Overlay\OverlayHelper.exe,unauthorized,2026-04-27 21:48:21
+32476,cncmd.exe,C:\Program Files\WindowsApps\advancedmicrodevicesinc-2.amdradeonsoftware_10.22.20073.0_x64__0a9344xs7nr4m\radeonsoftware\cncmd.exe,unauthorized,2026-04-27 21:48:21
+31488,csrss.exe,C:\Windows\System32\csrss.exe,unauthorized,2026-04-27 21:48:21
+31240,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:48:21
+31236,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:21
+29652,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:21
+29564,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+29448,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:48:21
+29280,ApplicationFrameHost.exe,C:\Windows\System32\ApplicationFrameHost.exe,unauthorized,2026-04-27 21:48:21
+29116,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+28992,SearchFilterHost.exe,C:\Windows\System32\SearchFilterHost.exe,unauthorized,2026-04-27 21:48:21
+28476,BridgeCommunication.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\BridgeCommunication.exe,unauthorized,2026-04-27 21:48:21
+27412,ReconsentNotification.exe,C:\Program Files\WindowsApps\AD2F1837.HPPrivacySettings_1.5.20.0_x64__v10z8vjag6ke6\DialogHost\ReconsentNotification.exe,unauthorized,2026-04-27 21:48:21
+26900,SECOCL64.exe,C:\Windows\System32\SECOCL64.exe,unauthorized,2026-04-27 21:48:21
+26788,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+26744,CrossDeviceService.exe,C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.26022.46.0_x64__cw5n1h2txyewy\CrossDeviceService.exe,unauthorized,2026-04-27 21:48:21
+26512,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+26300,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:21
+25248,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+25168,TouchpointGpuInfo.exe,C:\Windows\System32\DriverStore\FileRepository\hpanalyticscomp.inf_amd64_ef460d1f2a35fc16\x64\TouchpointGpuInfo.exe,unauthorized,2026-04-27 21:48:21
+23656,CrossDeviceResume.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe,unauthorized,2026-04-27 21:48:21
+23400,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:48:21
+22828,McUICnt.exe,C:\Program Files\Common Files\McAfee\Platform\McUICnt.exe,unauthorized,2026-04-27 21:48:21
+22668,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+22016,WidgetService.exe,C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe,unauthorized,2026-04-27 21:48:21
+21228,OmenInstallMonitor.exe,C:\Program Files\HP\OmenInstallMonitor\OmenInstallMonitor.exe,unauthorized,2026-04-27 21:48:21
+21200,dwm.exe,C:\Windows\System32\dwm.exe,unauthorized,2026-04-27 21:48:21
+21040,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:48:21
+20444,TextInputHost.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe,unauthorized,2026-04-27 21:48:21
+20364,OmenCommandCenterBackground.exe,C:\Program Files\WindowsApps\AD2F1837.OMENCommandCenter_1101.2603.3.0_x64__v10z8vjag6ke6\OmenCommandCenterApp\OmenCommandCenterBackground.exe,unauthorized,2026-04-27 21:48:21
+20288,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:48:21
+19948,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+19936,BlueStacksServices.exe,C:\Users\karth\AppData\Local\Programs\bluestacks-services\BlueStacksServices.exe,unauthorized,2026-04-27 21:48:21
+19804,BOAudioControl.exe,C:\Program Files\WindowsApps\ad2f1837.boaudiocontrol_1.40.284.0_x64__v10z8vjag6ke6\BOAudioControl.exe,unauthorized,2026-04-27 21:48:21
+18840,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:21
+18728,ctfmon.exe,C:\Windows\System32\ctfmon.exe,unauthorized,2026-04-27 21:48:21
+18524,GameInputRedistService.exe,C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe,unauthorized,2026-04-27 21:48:21
+17728,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:21
+17184,atieclxx.exe,C:\Windows\System32\DriverStore\FileRepository\u0387389.inf_amd64_995be970e30b8c79\B385477\atieclxx.exe,unauthorized,2026-04-27 21:48:21
+17132,unsecapp.exe,C:\Windows\System32\wbem\unsecapp.exe,unauthorized,2026-04-27 21:48:21
+16900,SecurityHealthSystray.exe,C:\Windows\System32\SecurityHealthSystray.exe,unauthorized,2026-04-27 21:48:21
+16612,backgroundTaskHost.exe,C:\Windows\System32\backgroundTaskHost.exe,unauthorized,2026-04-27 21:48:21
+16464,mcshield.exe,C:\Program Files\Common Files\McAfee\AMCore\mcshield.exe,unauthorized,2026-04-27 21:48:21
+16460,mcapexe.exe,C:\Program Files\Common Files\McAfee\VSCore_21_2\mcapexe.exe,unauthorized,2026-04-27 21:48:21
+16428,MfeAVSvc.exe,C:\Program Files\McAfee\MfeAV\MfeAVSvc.exe,unauthorized,2026-04-27 21:48:21
+16224,WmiApSrv.exe,C:\Windows\System32\wbem\WmiApSrv.exe,unauthorized,2026-04-27 21:48:21
+15868,claude.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\claude.exe,unauthorized,2026-04-27 21:48:21
+15864,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:21
+15608,dllhost.exe,C:\Windows\System32\dllhost.exe,unauthorized,2026-04-27 21:48:21
+15528,AdobeCollabSync.exe,C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe,unauthorized,2026-04-27 21:48:21
+15404,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:21
+14976,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:48:21
+14948,AppActions.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe,unauthorized,2026-04-27 21:48:20
+14896,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:20
+14264,Notepad.exe,C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2512.26.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe,unauthorized,2026-04-27 21:48:20
+13908,AdobeCollabSync.exe,C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe,unauthorized,2026-04-27 21:48:20
+13736,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:20
+13696,ETDCtrl.exe,C:\Windows\System32\ETDCtrl.exe,unauthorized,2026-04-27 21:48:20
+13064,sihost.exe,C:\Windows\System32\sihost.exe,unauthorized,2026-04-27 21:48:20
+12312,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:48:20
+12272,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:20
+11692,HPEnhancedLighting.Bg.exe,C:\Program Files\WindowsApps\ad2f1837.hpenhance_1.4.4.0_x64__v10z8vjag6ke6\Win32\HPEnhancedLighting.Bg.exe,unauthorized,2026-04-27 21:48:20
+11492,fontdrvhost.exe,C:\Windows\System32\fontdrvhost.exe,unauthorized,2026-04-27 21:48:20
+11016,ChatGPT.exe,C:\Program Files\WindowsApps\OpenAI.ChatGPT-Desktop_1.2026.43.0_x64__2p2nqsd0c76g0\app\ChatGPT.exe,unauthorized,2026-04-27 21:48:20
+10888,OfficeClickToRun.exe,C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeClickToRun.exe,unauthorized,2026-04-27 21:48:20
+10740,M365Copilot.exe,C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2604.47041.0_x64__8wekyb3d8bbwe\M365Copilot.exe,unauthorized,2026-04-27 21:48:20
+10388,ollama app.exe,C:\Users\karth\AppData\Local\Programs\Ollama\ollama app.exe,unauthorized,2026-04-27 21:48:20
+10176,NisSrv.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\NisSrv.exe,unauthorized,2026-04-27 21:48:20
+9728,vmcompute.exe,C:\Windows\System32\vmcompute.exe,unauthorized,2026-04-27 21:48:20
+9712,taskhostw.exe,C:\Windows\System32\taskhostw.exe,unauthorized,2026-04-27 21:48:20
+9616,ExpressVPNNotificationService.exe,C:\Program Files (x86)\ExpressVPN\expressvpn-ui\ExpressVPNNotificationService.exe,unauthorized,2026-04-27 21:48:20
+9000,AggregatorHost.exe,C:\Windows\System32\AggregatorHost.exe,unauthorized,2026-04-27 21:48:20
+8800,cowork-svc.exe,C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc\app\resources\cowork-svc.exe,unauthorized,2026-04-27 21:48:20
+8452,HPSystemEventUtilityBackground.exe,C:\Program Files\WindowsApps\AD2F1837.HPSystemEventUtility_3.2.16.0_x64__v10z8vjag6ke6\SystemEventUtility\HPSystemEventUtilityBackground.exe,unauthorized,2026-04-27 21:48:20
+8384,gamingservices.exe,C:\Program Files\WindowsApps\Microsoft.GamingServices_34.111.20001.0_x64__8wekyb3d8bbwe\gamingservices.exe,unauthorized,2026-04-27 21:48:20
+8376,gamingservicesnet.exe,C:\Program Files\WindowsApps\Microsoft.GamingServices_34.111.20001.0_x64__8wekyb3d8bbwe\gamingservicesnet.exe,unauthorized,2026-04-27 21:48:20
+8368,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:20
+8344,SearchProtocolHost.exe,C:\Windows\System32\SearchProtocolHost.exe,unauthorized,2026-04-27 21:48:20
+8080,McCSPServiceHost.exe,C:\Program Files\Common Files\McAfee\CSP\4.2.152.0\McCSPServiceHost.exe,unauthorized,2026-04-27 21:48:20
+7772,WmiPrvSE.exe,C:\Windows\System32\wbem\WmiPrvSE.exe,unauthorized,2026-04-27 21:48:20
+7504,unsecapp.exe,C:\Windows\System32\wbem\unsecapp.exe,unauthorized,2026-04-27 21:48:20
+7432,SecurityHealthService.exe,C:\Windows\System32\SecurityHealthService.exe,unauthorized,2026-04-27 21:48:20
+7396,crashpad_handler.exe,C:\Program Files\Google\Play Games Services\26.4.52.0\Service\data\windows.assets\crashpad_handler.exe,unauthorized,2026-04-27 21:48:20
+7348,ProtectedModuleHost.exe,C:\Program Files\Common Files\McAfee\ModuleCore\ProtectedModuleHost.exe,unauthorized,2026-04-27 21:48:20
+7020,MMSSHOST.exe,C:\Program Files\Common Files\McAfee\MMSSHost\MMSSHOST.exe,unauthorized,2026-04-27 21:48:20
+6784,OpenConsole.exe,C:\Users\karth\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe,unauthorized,2026-04-27 21:48:20
+6712,mfevtps.exe,C:\Windows\System32\mfevtps.exe,unauthorized,2026-04-27 21:48:20
+6648,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:20
+6520,NgcIso.exe,C:\Windows\System32\NgcIso.exe,unauthorized,2026-04-27 21:48:20
+6432,conhost.exe,C:\Windows\System32\conhost.exe,unauthorized,2026-04-27 21:48:20
+6324,expressvpnd.exe,C:\Program Files (x86)\ExpressVPN\expressvpnd\expressvpnd.exe,unauthorized,2026-04-27 21:48:20
+6120,msedgewebview2.exe,C:\Program Files (x86)\Microsoft\EdgeWebView\Application\147.0.3912.72\msedgewebview2.exe,unauthorized,2026-04-27 21:48:19
+5720,mongod.exe,C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe,unauthorized,2026-04-27 21:48:19
+5424,PEFService.exe,C:\Program Files\Common Files\McAfee\PEF\CORE\PEFService.exe,unauthorized,2026-04-27 21:48:19
+5400,HPCommRecovery.exe,C:\Program Files\HPCommRecovery\HPCommRecovery.exe,unauthorized,2026-04-27 21:48:19
+5312,nssm.exe,C:\Program Files (x86)\ExpressVPN\bootstrap\amd64\nssm.exe,unauthorized,2026-04-27 21:48:19
+5304,GooglePlayGamesServices.exe,C:\Program Files\Google\Play Games Services\26.4.52.0\Service\GooglePlayGamesServices.exe,unauthorized,2026-04-27 21:48:19
+5296,armsvc.exe,C:\Program Files (x86)\Common Files\Adobe\ARM\1.0\armsvc.exe,unauthorized,2026-04-27 21:48:19
+5280,ETDService.exe,C:\Windows\System32\ETDService.exe,unauthorized,2026-04-27 21:48:19
+5224,MsMpEng.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\MsMpEng.exe,unauthorized,2026-04-27 21:48:19
+5188,wslservice.exe,C:\Program Files\WSL\wslservice.exe,unauthorized,2026-04-27 21:48:19
+5104,SECOMN64.exe,C:\Windows\System32\SECOMN64.exe,unauthorized,2026-04-27 21:48:19
+5092,RtkBtManServ.exe,C:\Windows\RtkBtManServ.exe,unauthorized,2026-04-27 21:48:19
+5072,RtkAudUService64.exe,C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_1c0a31316508effa\RtkAudUService64.exe,unauthorized,2026-04-27 21:48:19
+5032,mfemms.exe,C:\Program Files\Common Files\McAfee\SystemCore\mfemms.exe,unauthorized,2026-04-27 21:48:19
+4944,MpDefenderCoreService.exe,C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26030.3011-0\MpDefenderCoreService.exe,unauthorized,2026-04-27 21:48:19
+4884,GameInputRedistService.exe,C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe,unauthorized,2026-04-27 21:48:19
+4820,HPSystemEventUtilityHost.exe,C:\Program Files\WindowsApps\AD2F1837.HPSystemEventUtility_3.2.16.0_x64__v10z8vjag6ke6\SystemEventUtility\HPSystemEventUtilityHost.exe,unauthorized,2026-04-27 21:48:19
+4572,spoolsv.exe,C:\Windows\System32\spoolsv.exe,unauthorized,2026-04-27 21:48:19
+4512,HP.HPX.exe,C:\Program Files\WindowsApps\AD2F1837.myHP_54.52610.3208.0_x64__v10z8vjag6ke6\HP.HPX.exe,unauthorized,2026-04-27 21:48:19
+3948,hp-one-agent-service.exe,C:\Program Files\HP\HP One Agent\hp-one-agent-service.exe,unauthorized,2026-04-27 21:48:19
+3908,RuntimeBroker.exe,C:\Windows\System32\RuntimeBroker.exe,unauthorized,2026-04-27 21:48:19
+3828,TouchpointAnalyticsClientService.exe,C:\Windows\System32\DriverStore\FileRepository\hpanalyticscomp.inf_amd64_ef460d1f2a35fc16\x64\TouchpointAnalyticsClientService.exe,unauthorized,2026-04-27 21:48:19
+3620,msedge.exe,C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe,unauthorized,2026-04-27 21:48:19
+3452,DiagsCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\DiagsCap.exe,unauthorized,2026-04-27 21:48:19
+3444,SysInfoCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\SysInfoCap.exe,unauthorized,2026-04-27 21:48:19
+3436,AppHelperCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\AppHelperCap.exe,unauthorized,2026-04-27 21:48:18
+3424,NetworkCap.exe,C:\Windows\System32\DriverStore\FileRepository\hpcustomcapcomp.inf_amd64_db0ee1e66e6d408e\x64\NetworkCap.exe,unauthorized,2026-04-27 21:48:18
+3276,MemCompression,MemCompression,unauthorized,2026-04-27 21:48:18
+3008,atiesrxx.exe,C:\Windows\System32\DriverStore\FileRepository\u0387389.inf_amd64_995be970e30b8c79\B385477\atiesrxx.exe,unauthorized,2026-04-27 21:48:18
+3000,amdfendrsr.exe,C:\Windows\System32\amdfendrsr.exe,unauthorized,2026-04-27 21:48:18
+1776,Widgets.exe,C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe,unauthorized,2026-04-27 21:48:18
+1632,fontdrvhost.exe,C:\Windows\System32\fontdrvhost.exe,unauthorized,2026-04-27 21:48:18
+1468,lsass.exe,C:\Windows\System32\lsass.exe,unauthorized,2026-04-27 21:48:18
+1448,LsaIso.exe,C:\Windows\System32\LsaIso.exe,unauthorized,2026-04-27 21:48:18
+1416,services.exe,C:\Windows\System32\services.exe,unauthorized,2026-04-27 21:48:18
+1292,wininit.exe,C:\Windows\System32\wininit.exe,unauthorized,2026-04-27 21:48:18
+1156,csrss.exe,C:\Windows\System32\csrss.exe,unauthorized,2026-04-27 21:48:18
+1136,winlogon.exe,C:\Windows\System32\winlogon.exe,unauthorized,2026-04-27 21:48:18
+1052,SearchHost.exe,C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe,unauthorized,2026-04-27 21:48:18
+1012,HPMediaNetwork.exe,C:\Program Files\HP\HP Media Network\HPMediaNetwork.exe,unauthorized,2026-04-27 21:48:18
+772,smss.exe,C:\Windows\System32\smss.exe,unauthorized,2026-04-27 21:48:18
+188,unknown,N/A,unauthorized,2026-04-27 21:48:18
+0,System Idle Process,N/A,unauthorized,2026-04-27 21:48:18

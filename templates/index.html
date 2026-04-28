@@ -1,0 +1,364 @@
+<html>
+<head>
+  <title>UAIT – Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+    }
+    header {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 14px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { color: #00ff9c; font-size: 16px; letter-spacing: 3px; }
+    header a  { color: #ff4444; text-decoration: none; font-size: 12px; }
+
+    .stats {
+      display: flex;
+      gap: 16px;
+      padding: 20px 28px 0;
+    }
+    .stat-card {
+      flex: 1;
+      background: #161b22;
+      border: 1px solid #30363d;
+      padding: 18px;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .stat-card .num { font-size: 28px; font-weight: bold; }
+    .stat-card .lbl { font-size: 11px; color: #8b949e; margin-top: 4px; }
+    .authorized   { color: #00ff9c; }
+    .suspicious   { color: #ffa500; }
+    .unauthorized { color: #ff4444; }
+
+    .controls {
+      padding: 16px 28px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      padding: 9px 20px;
+      background: #00ff9c;
+      color: #000;
+      font-family: 'Courier New', monospace;
+      font-weight: bold;
+      font-size: 12px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+    button:hover { background: #00cc7a; }
+    .btn-red   { background: #ff4444; color: #fff; }
+    .btn-red:hover { background: #cc3333; }
+    .btn-grey  { background: #30363d; color: #c9d1d9; }
+    .btn-grey:hover { background: #444d56; }
+
+    #status { font-size: 12px; color: #8b949e; }
+
+    .tabs {
+      display: flex;
+      gap: 0;
+      padding: 0 28px;
+      border-bottom: 1px solid #30363d;
+    }
+    .tab {
+      padding: 10px 22px;
+      cursor: pointer;
+      font-size: 12px;
+      color: #8b949e;
+      border-bottom: 2px solid transparent;
+    }
+    .tab.active { color: #00ff9c; border-bottom: 2px solid #00ff9c; }
+
+    .panel { display: none; padding: 20px 28px; }
+    .panel.active { display: block; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    th {
+      text-align: left;
+      padding: 8px 10px;
+      background: #161b22;
+      color: #8b949e;
+      border-bottom: 1px solid #30363d;
+    }
+    td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #21262d;
+    }
+    tr:hover td { background: #161b22; }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 10px;
+      font-weight: bold;
+    }
+    .badge.authorized   { background: #00ff9c22; color: #00ff9c; }
+    .badge.suspicious   { background: #ffa50022; color: #ffa500; }
+    .badge.unauthorized { background: #ff444422; color: #ff4444; }
+
+    .wl-row { display: flex; gap: 10px; margin-bottom: 14px; }
+    .wl-row input {
+      flex: 1;
+      padding: 9px 12px;
+      background: #000;
+      color: #00ff9c;
+      border: 1px solid #30363d;
+      font-family: 'Courier New', monospace;
+      outline: none;
+    }
+    .wl-row input:focus { border-color: #00ff9c; }
+
+    .del-btn {
+      padding: 3px 10px;
+      background: #ff444422;
+      color: #ff4444;
+      border: 1px solid #ff444444;
+      cursor: pointer;
+      font-size: 11px;
+    }
+    .del-btn:hover { background: #ff4444; color: #fff; }
+
+    .app-btn {
+      padding: 3px 10px;
+      background: #00ff9c22;
+      color: #00ff9c;
+      border: 1px solid #00ff9c44;
+      cursor: pointer;
+      font-size: 11px;
+    }
+    .app-btn:hover { background: #00ff9c; color: #000; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>&#x26A0; UAIT — Unauthorised Application Identification Tool</h1>
+  <a href="/logout">&#x2715; Logout</a>
+</header>
+
+<div class="stats">
+  <div class="stat-card">
+    <div class="num authorized"  id="cnt-auth">—</div>
+    <div class="lbl">AUTHORIZED</div>
+  </div>
+  <div class="stat-card">
+    <div class="num suspicious"  id="cnt-susp">—</div>
+    <div class="lbl">SUSPICIOUS</div>
+  </div>
+  <div class="stat-card">
+    <div class="num unauthorized" id="cnt-unauth">—</div>
+    <div class="lbl">UNAUTHORIZED</div>
+  </div>
+</div>
+
+<div class="controls">
+  <button onclick="runScan()">&#x25B6; RUN SCAN</button>
+  <button class="btn-grey" onclick="loadAlerts()">&#x1F514; VIEW ALERTS</button>
+  <a href="/report"><button class="btn-grey">&#x2193; DOWNLOAD REPORT</button></a>
+  <span id="status">Ready.</span>
+</div>
+
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('processes')">Processes</div>
+  <div class="tab"        onclick="switchTab('alerts')">Alerts</div>
+  <div class="tab"        onclick="switchTab('whitelist')">Whitelist</div>
+</div>
+
+<!-- PROCESSES PANEL -->
+<div class="panel active" id="tab-processes">
+  <table>
+    <thead>
+      <tr>
+        <th>PID</th><th>Name</th><th>Executable Path</th>
+        <th>Memory (MB)</th><th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="proc-tbody">
+      <tr><td colspan="5" style="color:#555;text-align:center;padding:20px">
+        Click "RUN SCAN" to start.
+      </td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ALERTS PANEL -->
+<div class="panel" id="tab-alerts">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>PID</th><th>Name</th><th>Path</th>
+        <th>Status</th><th>Timestamp</th><th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="alert-tbody">
+      <tr><td colspan="7" style="color:#555;text-align:center;padding:20px">
+        No alerts loaded.
+      </td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- WHITELIST PANEL -->
+<div class="panel" id="tab-whitelist">
+  <div class="wl-row">
+    <input id="wl-input" placeholder="Enter application name to whitelist (e.g. chrome.exe)" />
+    <button onclick="addWhitelist()">+ ADD</button>
+  </div>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Application Name</th><th>Action</th></tr>
+    </thead>
+    <tbody id="wl-tbody">
+      <tr><td colspan="3" style="color:#555;text-align:center;padding:20px">Loading...</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+// ── Tab Switching ──────────────────────────────────────────────
+function switchTab(name) {
+  document.querySelectorAll(".tab").forEach((t,i) => {
+    t.classList.toggle("active", ["processes","alerts","whitelist"][i] === name);
+  });
+  document.querySelectorAll(".panel").forEach((p,i) => {
+    p.classList.toggle("active", ["tab-processes","tab-alerts","tab-whitelist"][i] === "tab-"+name);
+  });
+  if (name === "alerts")    loadAlerts();
+  if (name === "whitelist") loadWhitelist();
+}
+
+// ── Run Scan ───────────────────────────────────────────────────
+function runScan() {
+  document.getElementById("status").textContent = "Scanning…";
+  fetch("/scan", { method: "POST" })
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById("cnt-auth").textContent   = data.counts.authorized;
+      document.getElementById("cnt-susp").textContent   = data.counts.suspicious;
+      document.getElementById("cnt-unauth").textContent = data.counts.unauthorized;
+      document.getElementById("status").textContent =
+        `Scan complete — ${data.processes.length} processes found.`;
+
+      const tbody = document.getElementById("proc-tbody");
+      tbody.innerHTML = "";
+      data.processes.forEach(p => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${p.pid}</td>
+          <td>${p.name}</td>
+          <td style="max-width:320px;overflow:hidden;text-overflow:ellipsis;
+                     white-space:nowrap" title="${p.path}">${p.path}</td>
+          <td>${p.mem_mb}</td>
+          <td><span class="badge ${p.status}">${p.status.toUpperCase()}</span></td>`;
+        tbody.appendChild(tr);
+      });
+    });
+}
+
+// ── Alerts ────────────────────────────────────────────────────
+function loadAlerts() {
+  fetch("/alerts")
+    .then(r => r.json())
+    .then(data => {
+      const tbody = document.getElementById("alert-tbody");
+      tbody.innerHTML = "";
+      if (!data.alerts.length) {
+        tbody.innerHTML =
+          '<tr><td colspan="7" style="color:#555;text-align:center;padding:20px">No alerts.</td></tr>';
+        return;
+      }
+      data.alerts.forEach(a => {
+        const tr = document.createElement("tr");
+        tr.id = "alert-" + a.id;
+        tr.innerHTML = `
+          <td>${a.id}</td><td>${a.pid}</td><td>${a.name}</td>
+          <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;
+                     white-space:nowrap" title="${a.path}">${a.path}</td>
+          <td><span class="badge ${a.status}">${a.status.toUpperCase()}</span></td>
+          <td>${a.time}</td>
+          <td>
+            <button class="app-btn" onclick="approveApp('${a.name}',${a.id})">Approve</button>
+            <button class="del-btn" onclick="dismissAlert(${a.id})" style="margin-left:4px">Dismiss</button>
+          </td>`;
+        tbody.appendChild(tr);
+      });
+    });
+}
+
+function dismissAlert(id) {
+  fetch("/alerts/dismiss/" + id, { method: "DELETE" })
+    .then(() => {
+      const row = document.getElementById("alert-" + id);
+      if (row) row.remove();
+    });
+}
+
+function approveApp(name, alertId) {
+  fetch("/whitelist/add", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name })
+  })
+  .then(() => dismissAlert(alertId));
+}
+
+// ── Whitelist ─────────────────────────────────────────────────
+function loadWhitelist() {
+  fetch("/whitelist")
+    .then(r => r.json())
+    .then(data => {
+      const tbody = document.getElementById("wl-tbody");
+      tbody.innerHTML = "";
+      data.whitelist.forEach(w => {
+        const tr = document.createElement("tr");
+        tr.id = "wl-" + w.id;
+        tr.innerHTML = `
+          <td>${w.id}</td><td>${w.name}</td>
+          <td><button class="del-btn" onclick="removeWhitelist(${w.id})">Remove</button></td>`;
+        tbody.appendChild(tr);
+      });
+    });
+}
+
+function addWhitelist() {
+  const name = document.getElementById("wl-input").value.trim();
+  if (!name) return;
+  fetch("/whitelist/add", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name })
+  })
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById("wl-input").value = "";
+    loadWhitelist();
+  });
+}
+
+function removeWhitelist(id) {
+  fetch("/whitelist/remove/" + id, { method: "DELETE" })
+    .then(() => {
+      const row = document.getElementById("wl-" + id);
+      if (row) row.remove();
+    });
+}
+
+// Load whitelist on page open
+loadWhitelist();
+</script>
+</body>
+</html>
